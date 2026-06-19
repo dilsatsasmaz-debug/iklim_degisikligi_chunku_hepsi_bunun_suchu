@@ -9,3 +9,4 @@ bir platform oyunu olacak
 #### oyun:
 oyunda çöp toplayıp insanları uyaracağız ve krakter kazanacğız ve eğer 10 kraker toplamayı başarırsak boss ile yani direkt hava kirliliğiyle savaşacağızve ona temiz ve pırıl pırıl kutular ile altın zurnalar atacağız.
 oyunda pygame kullanmöaktan kaçınmak istiyorum o yüzden yukardaki gibi çizimleri olacak ve bazı konuşmalarda gerçekten konuşacak çünkü hem oraya yazması sürer hemde bunu kullanmak istiyorum.
+(altın zurna bir arkadaşımın projesine göndermedir)
