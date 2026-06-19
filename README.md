@@ -3,10 +3,8 @@
 iklim değişikliğinin sorunları soğuğa alışmış hayvanların yok olması ayda soğukta yetişen bitkilerin soyunun tükenmesi
 iklim değişikliği şöyle çözülür: elektrikli arabalar ile ve havayı kirletmeyerek
 benim projem:
-
-
 bir platform oyunu olacak
-
+![görsel](https://raw.githubusercontent.com/dilsatsasmaz-debug/iklim_degisikligi_chunku_hepsi_bunun_suchu/refs/heads/main/asfd.PNG)
 
 #### oyun:
 oyunda çöp toplayıp insanları uyaracağız ve krakter kazanacğız ve eğer 10 kraker toplamayı başarırsak boss ile yani direkt hava kirliliğiyle savaşacağızve ona temiz ve pırıl pırıl kutular ile altın zurnalar atacağız.
