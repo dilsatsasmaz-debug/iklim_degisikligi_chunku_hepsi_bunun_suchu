@@ -12,5 +12,5 @@ oyunda pygame kullanmöaktan kaçınmak istiyorum o yüzden yukardaki gibi çizi
 (altın zurna bir arkadaşımın projesine göndermedir)
 
 
-##### bu oyunun amacı nedir?
+### bu oyunun amacı nedir?
 oyunun amacı aslında çocuklara yani kökten direkt doğanın korunmasın gerektiğini ve doğanın korunmaısnın iyi olduğunu çöp topla ödül al mantığıyla anlatır.
